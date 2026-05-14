@@ -207,8 +207,9 @@ void TCup::calc_target_coe(double target, std::string type, std::string name)
         {
 
         double sum_vol=0;
-        double sum_mass, mass_coe;
-        double vol_coe;
+        double sum_mass = 0;
+        double mass_coe = 0;
+        double vol_coe = 0;
         int id;
         int wyb;
 
